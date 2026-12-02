@@ -1,0 +1,1079 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Varun Lomte | Career Portfolio</title>
+<meta name="description" content="Varun Lomte - MBA Business Analytics student, entrepreneur and aspiring business analyst.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+ --bg:#f4f7fc;
+ --surface:#ffffff;
+ --text:#17283f;
+ --muted:#718096;
+ --blue:#2459a6;
+ --navy:#10243e;
+ --line:#e2e8f0;
+ --accent:#e7efff;
+ --shadow:0 8px 30px rgba(20,40,70,.06);
+}
+body.dark {
+ --bg:#0b1422;
+ --surface:#142238;
+ --text:#edf3fc;
+ --muted:#a5b3c6;
+ --blue:#8ab7ff;
+ --navy:#dceaff;
+ --line:#293a51;
+ --accent:#203b5e;
+ --shadow:0 8px 30px rgba(0,0,0,.2);
+}
+* {box-sizing:border-box;margin:0;padding:0}
+html {scroll-behavior:smooth;scroll-padding-top:90px}
+body {
+ background:var(--bg);
+ color:var(--text);
+ font-family:'DM Sans',sans-serif;
+ line-height:1.7;
+ transition:.25s;
+}
+a {color:inherit;text-decoration:none}
+button {font:inherit;cursor:pointer}
+img,video {max-width:100%}
+
+nav {
+ position:sticky;top:0;z-index:100;
+ background:var(--surface);
+ border-bottom:1px solid var(--line);
+ padding:13px 5%;
+ display:flex;align-items:center;
+ justify-content:space-between;gap:15px;
+}
+.brand {font:800 22px Manrope;color:var(--blue)}
+.navlinks {display:flex;gap:17px;align-items:center}
+.navlinks a {
+ font-size:11px;color:var(--muted);font-weight:700;
+ transition:.2s;
+}
+.navlinks a:hover,.navlinks a.active {color:var(--blue)}
+.theme,.menu {
+ border:1px solid var(--line);
+ background:var(--bg);color:var(--text);
+ padding:8px 12px;border-radius:9px;
+}
+.menu {display:none}
+.container {max-width:1120px;margin:auto;padding:0 25px}
+section {padding:75px 0}
+h1,h2,h3 {font-family:Manrope;line-height:1.3}
+h1 {font-size:clamp(38px,6vw,65px);margin:14px 0}
+h2 {font-size:32px;margin:10px 0 12px}
+h3 {font-size:18px}
+p {color:var(--muted)}
+.eyebrow {
+ color:var(--blue);font-size:11px;font-weight:800;
+ letter-spacing:2px;text-transform:uppercase;
+}
+.sub {max-width:720px;margin-bottom:28px}
+.hero {padding:100px 0 85px}
+.hero-grid {
+ display:grid;grid-template-columns:1.6fr .8fr;
+ gap:50px;align-items:center;
+}
+.hero h1 span {color:var(--blue)}
+.hero p {max-width:650px}
+.profile {
+ width:245px;height:285px;border-radius:22px;
+ background:var(--accent);border:1px solid var(--line);
+ display:flex;align-items:center;justify-content:center;
+ overflow:hidden;font-size:60px;color:var(--blue);
+ margin:auto;
+}
+.profile img {width:100%;height:100%;object-fit:cover}
+.buttons {display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+.btn {
+ display:inline-block;padding:11px 18px;
+ border-radius:9px;font-size:12px;font-weight:700;
+ border:1px solid var(--blue);
+}
+.primary {background:var(--blue);color:white}
+.secondary {color:var(--blue)}
+.stats {display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:30px}
+.stat {
+ padding:15px;background:var(--surface);
+ border:1px solid var(--line);border-radius:12px;
+}
+.stat strong {display:block;color:var(--blue);font-size:20px}
+.stat small {color:var(--muted)}
+
+.section-head {margin-bottom:28px}
+.grid {display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.card {
+ background:var(--surface);border:1px solid var(--line);
+ padding:23px;border-radius:15px;
+ box-shadow:var(--shadow);transition:.2s;
+}
+.card:hover {transform:translateY(-3px);border-color:var(--blue)}
+.card p {font-size:14px;margin-top:9px}
+.meta {font-size:12px;color:var(--blue);font-weight:700;margin-top:7px}
+.tags {display:flex;gap:7px;flex-wrap:wrap;margin-top:15px}
+.tag {
+ font-size:11px;padding:5px 10px;
+ background:var(--accent);color:var(--blue);
+ border-radius:20px;
+}
+.skills {display:flex;gap:10px;flex-wrap:wrap}
+.skills span {
+ padding:10px 14px;border:1px solid var(--line);
+ background:var(--surface);border-radius:9px;font-size:13px;
+}
+.timeline {border-left:2px solid var(--line);padding-left:25px}
+.timeline .card {margin-bottom:17px;position:relative}
+.timeline .card:before {
+ content:"";position:absolute;left:-33px;top:25px;
+ width:12px;height:12px;border-radius:50%;
+ background:var(--blue);
+}
+.project-link {
+ display:inline-block;color:var(--blue);
+ font-size:13px;font-weight:700;margin-top:13px;
+}
+
+/* CERTIFICATE GALLERY */
+.filters {
+ display:flex;gap:9px;flex-wrap:wrap;margin:20px 0 25px;
+}
+.filter {
+ padding:9px 14px;border:1px solid var(--line);
+ background:var(--surface);color:var(--text);
+ border-radius:20px;font-size:12px;font-weight:700;
+}
+.filter.active {background:var(--blue);color:white;border-color:var(--blue)}
+.cert-grid {display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.cert-card {
+ background:var(--surface);border:1px solid var(--line);
+ border-radius:13px;padding:17px;display:flex;
+ flex-direction:column;gap:9px;transition:.2s;
+}
+.cert-card:hover {transform:translateY(-4px);border-color:var(--blue)}
+.cert-icon {
+ background:var(--accent);color:var(--blue);
+ width:42px;height:42px;border-radius:10px;
+ display:flex;align-items:center;justify-content:center;
+ font-size:19px;
+}
+.cert-card h3 {font-size:14px}
+.cert-card p {font-size:11px}
+.cert-card button {
+ border:0;background:var(--accent);color:var(--blue);
+ padding:10px;border-radius:8px;font-weight:700;
+ font-size:12px;margin-top:auto;
+}
+.cert-card button:hover {background:var(--blue);color:white}
+
+/* MEDIA */
+.gallery {display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.media-card {
+ padding:17px;border:1px solid var(--line);
+ background:var(--surface);border-radius:12px;
+}
+.media-card p {font-size:12px;margin:7px 0}
+.media-card a {color:var(--blue);font-size:12px;font-weight:700}
+.media-card img {width:100%;border-radius:8px;margin-top:10px}
+.media-card video {width:100%;margin-top:10px;border-radius:8px}
+
+/* MODAL */
+.modal {
+ display:none;position:fixed;inset:0;
+ background:rgba(4,13,27,.9);z-index:500;
+ align-items:center;justify-content:center;padding:15px;
+}
+.modal.open {display:flex}
+.modal-box {
+ background:var(--surface);width:min(1050px,100%);
+ height:min(88vh,800px);border-radius:14px;
+ display:flex;flex-direction:column;overflow:hidden;
+}
+.modal-top {
+ display:flex;justify-content:space-between;
+ align-items:center;padding:13px 18px;gap:10px;
+}
+.modal-top strong {font-size:13px}
+.modal-actions {display:flex;gap:8px;align-items:center}
+.modal-content {
+ flex:1;min-height:0;background:#e8edf3;
+ display:flex;align-items:center;justify-content:center;
+}
+.modal-content img {
+ max-width:100%;max-height:100%;object-fit:contain;
+}
+.modal-content iframe {width:100%;height:100%;border:0;background:white}
+.close {
+ border:0;background:var(--accent);color:var(--text);
+ padding:9px 13px;border-radius:8px;
+}
+footer {
+ background:var(--navy);color:white;
+ padding:30px;text-align:center;font-size:13px;
+}
+footer p {color:#c5d2e4}
+
+.contact-grid {display:grid;grid-template-columns:1fr 1fr;gap:20px}
+input,textarea {
+ width:100%;padding:13px;margin:7px 0 15px;
+ border:1px solid var(--line);border-radius:8px;
+ background:var(--surface);color:var(--text);
+}
+textarea {min-height:120px}
+.empty {color:var(--muted);font-size:13px;display:none}
+
+@media(max-width:950px) {
+ .navlinks {gap:10px}
+ .navlinks a {font-size:10px}
+ .cert-grid {grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:760px) {
+ .navlinks {
+  display:none;position:absolute;top:60px;left:0;
+  width:100%;background:var(--surface);padding:20px;
+  flex-direction:column;align-items:flex-start;
+  border-bottom:1px solid var(--line);
+ }
+ .navlinks.show {display:flex}
+ .menu {display:block}
+ .hero-grid,.grid,.contact-grid {grid-template-columns:1fr}
+ .hero {padding:65px 0}
+ .profile {width:190px;height:220px}
+ .gallery {grid-template-columns:1fr 1fr}
+}
+@media(max-width:480px) {
+ .stats {grid-template-columns:1fr}
+ .gallery,.cert-grid {grid-template-columns:1fr}
+ section {padding:55px 0}
+ h2 {font-size:27px}
+ .modal-top {flex-wrap:wrap}
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+ <a href="#home" class="brand">VL.</a>
+
+ <button class="menu" onclick="toggleMenu()">☰</button>
+
+ <div class="navlinks" id="navlinks">
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#education">Education</a>
+  <a href="#experience">Experience</a>
+  <a href="#projects">Projects</a>
+  <a href="#skills">Skills</a>
+  <a href="#certificates">Certificates</a>
+  <a href="#achievements">Achievements</a>
+  <a href="#media">Media</a>
+  <a href="#contact">Contact</a>
+ </div>
+
+ <button class="theme" onclick="toggleTheme()">☾ / ☀</button>
+</nav>
+
+<main>
+
+<!-- HOME -->
+<section class="hero" id="home">
+ <div class="container hero-grid">
+  <div>
+   <div class="eyebrow">MY PROFESSIONAL PORTFOLIO</div>
+   <h1>Hello, I'm<br><span>Varun Lomte.</span></h1>
+
+   <h3>MBA Business Analytics Student | Entrepreneur</h3>
+
+   <p style="margin-top:18px">
+    I bring together business knowledge, entrepreneurial
+    experience and analytical thinking to understand
+    challenges and explore smarter business decisions.
+   </p>
+
+   <div class="buttons">
+    <a class="btn primary" href="#projects">Explore My Work ↗</a>
+    <a class="btn secondary" href="assets/Varun_Lomte_CV.pdf" download>Download CV ↓</a>
+    <a class="btn secondary" href="https://www.linkedin.com/in/varun-lomte-a9ba47348/" target="_blank" rel="noopener">LinkedIn ↗</a>
+   </div>
+
+   <div class="stats">
+    <div class="stat"><strong>MBA</strong><small>Business Analytics</small></div>
+    <div class="stat"><strong>Founder</strong><small>Varun Logistics</small></div>
+    <div class="stat"><strong>13</strong><small>Unique certificates</small></div>
+   </div>
+  </div>
+
+  <div class="profile">
+   <img src="assets/profile/varun.jpg" alt="Varun Lomte"
+    onerror="this.style.display='none';this.parentElement.innerHTML='VL';">
+  </div>
+ </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+ <div class="container">
+  <div class="section-head">
+   <div class="eyebrow">01 / ABOUT ME</div>
+   <h2>My Professional Story</h2>
+  </div>
+
+  <div class="card">
+   <p>
+    I am pursuing an MBA in Business Analytics at Lovely
+    Professional University, building on my academic
+    foundation in Accounting and Finance.
+   </p>
+   <p>
+    Alongside my studies, I manage Varun Logistics, gaining
+    practical exposure to transportation, customer
+    coordination, business operations and finance.
+   </p>
+   <p>
+    I am interested in the connection between business
+    strategy, data, technology and decision-making.
+    My goal is to develop into a professional who can
+    understand business problems and translate information
+    into meaningful recommendations.
+   </p>
+  </div>
+ </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+ <div class="container">
+  <div class="eyebrow">02 / EDUCATION</div>
+  <h2>Academic Journey</h2>
+
+  <div class="timeline">
+   <div class="card">
+    <h3>MBA – Business Analytics</h3>
+    <div class="meta">Lovely Professional University | 2026–2028</div>
+    <p>Postgraduate studies in business analytics.</p>
+   </div>
+
+   <div class="card">
+    <h3>BBA – Accounting and Finance</h3>
+    <div class="meta">Palamuru University | 2022–2025</div>
+    <p>Undergraduate foundation in accounting, finance and business.</p>
+   </div>
+
+   <div class="card">
+    <h3>Intermediate – Science</h3>
+    <div class="meta">Rishi Junior College | 2021–2023</div>
+   </div>
+
+   <div class="card">
+    <h3>School Education</h3>
+    <div class="meta">Fatima</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+ <div class="container">
+  <div class="eyebrow">03 / EXPERIENCE</div>
+  <h2>Entrepreneurial Experience</h2>
+
+  <div class="card">
+   <h3>Owner – Varun Logistics</h3>
+   <div class="meta">Mahabubnagar, Telangana | April 2026 – Present</div>
+   <p>
+    Managing a logistics and transportation business
+    alongside postgraduate studies.
+   </p>
+   <ul style="padding-left:20px;margin-top:12px;color:var(--muted);font-size:14px">
+    <li>Day-to-day logistics and transportation operations.</li>
+    <li>Customer coordination and business relationships.</li>
+    <li>Transportation planning and operational requirements.</li>
+    <li>Financial management and expense tracking.</li>
+    <li>Routine business decisions and management.</li>
+   </ul>
+   <div class="tags">
+    <span class="tag">Business Operations</span>
+    <span class="tag">Transportation</span>
+    <span class="tag">Finance</span>
+    <span class="tag">Customer Coordination</span>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+ <div class="container">
+  <div class="eyebrow">04 / PROJECTS & BRAND WORK</div>
+  <h2>Selected Projects</h2>
+  <p class="sub">Business, analytics and creative work.</p>
+
+  <div class="grid">
+
+   <div class="card">
+    <div class="eyebrow">BRAND PROJECT</div>
+    <h3>Rimore Clothing</h3>
+    <p>
+     A clothing-brand project associated with Rimore.
+     This portfolio section can showcase the brand concept,
+     audience research, positioning, marketing strategy,
+     creative assets and project deliverables.
+    </p>
+    <div class="tags">
+     <span class="tag">Clothing Brand</span>
+     <span class="tag">Brand Strategy</span>
+     <span class="tag">Marketing</span>
+    </div>
+    <a class="project-link"
+     href="https://www.instagram.com/_rimore_/"
+     target="_blank" rel="noopener">
+     Visit Rimore Instagram ↗
+    </a>
+    <br>
+    <a class="project-link"
+     href="assets/projects/rimore/presentation.pptx" download>
+     Download Rimore Presentation ↓
+    </a>
+    <br>
+    <a class="project-link"
+     href="assets/projects/rimore/project-report.pdf" download>
+     Download Project Report ↓
+    </a>
+   </div>
+
+   <div class="card">
+    <div class="eyebrow">BUSINESS ANALYTICS</div>
+    <h3>Food Distribution – Delivery Analysis</h3>
+    <p>
+     Analytical case project examining late deliveries,
+     warehouse performance, delivery routes and operational
+     KPIs using synthetic business data.
+    </p>
+    <div class="tags">
+     <span class="tag">Excel</span>
+     <span class="tag">Power BI</span>
+     <span class="tag">Operations Analytics</span>
+    </div>
+    <a class="project-link"
+     href="assets/projects/delivery-analysis.pdf" download>
+     Download Project Report ↓
+    </a>
+   </div>
+
+   <div class="card">
+    <div class="eyebrow">BUSINESS STRATEGY</div>
+    <h3>E-commerce Sales Strategy</h3>
+    <p>
+     Business analysis and strategic recommendations
+     for an e-commerce company using marketplace sales
+     performance information.
+    </p>
+    <a class="project-link"
+     href="assets/projects/ecommerce-strategy.pptx" download>
+     Download Presentation ↓
+    </a>
+   </div>
+
+  </div>
+ </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+ <div class="container">
+  <div class="eyebrow">05 / CAPABILITIES</div>
+  <h2>Skills & Expertise</h2>
+
+  <div class="card">
+   <h3>Analytics & Technology</h3>
+   <div class="skills" style="margin:15px 0 25px">
+    <span>Microsoft Excel</span>
+    <span>Power BI</span>
+    <span>DAX</span>
+    <span>Python</span>
+    <span>SQL Server</span>
+    <span>Data Analysis</span>
+    <span>Business Intelligence</span>
+    <span>Microsoft Copilot</span>
+    <span>Prompt Engineering</span>
+   </div>
+
+   <h3>Business & Finance</h3>
+   <div class="skills" style="margin:15px 0 25px">
+    <span>Business Analytics</span>
+    <span>Accounting</span>
+    <span>Financial Analysis</span>
+    <span>Business Management</span>
+    <span>Entrepreneurship</span>
+    <span>Operations Management</span>
+   </div>
+
+   <h3>Professional Skills</h3>
+   <div class="skills" style="margin-top:15px">
+    <span>Communication</span>
+    <span>Leadership</span>
+    <span>Problem Solving</span>
+    <span>Presentation</span>
+    <span>Customer Coordination</span>
+    <span>Decision Making</span>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- CERTIFICATES -->
+<section id="certificates">
+ <div class="container">
+  <div class="eyebrow">06 / PROFESSIONAL DEVELOPMENT</div>
+  <h2>Certifications & Learning</h2>
+  <p class="sub">
+   A collection of professional courses and certifications.
+   Click any certificate to preview the original document
+   and download it.
+  </p>
+
+  <div class="filters">
+   <button class="filter active" data-filter="all">All Certificates</button>
+   <button class="filter" data-filter="analytics">Business Analytics</button>
+   <button class="filter" data-filter="ai">AI & Technology</button>
+   <button class="filter" data-filter="business">Business Development</button>
+  </div>
+
+  <div class="cert-grid" id="certificateGrid"></div>
+  <p class="empty" id="emptyMessage">No certificates in this category.</p>
+ </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements">
+ <div class="container">
+  <div class="eyebrow">07 / ACHIEVEMENTS & ACTIVITIES</div>
+  <h2>Beyond Academics</h2>
+
+  <div class="grid">
+   <div class="card">
+    <h3>MedPlus Optics Knowledge Quiz</h3>
+    <div class="meta">First Prize | 2026</div>
+    <p>
+     Secured first prize among 30 participants in a quiz
+     covering Essilor lens coating and lens technology.
+    </p>
+   </div>
+
+   <div class="card">
+    <h3>College Event Hosting</h3>
+    <p>
+     Experience hosting college events and engaging with
+     audiences.
+    </p>
+   </div>
+
+   <div class="card">
+    <h3>Continuous Learning</h3>
+    <p>
+     Ongoing professional development in business analytics,
+     artificial intelligence, technology and entrepreneurship.
+    </p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- MEDIA & PRESENTATIONS -->
+<section id="media">
+ <div class="container">
+  <div class="eyebrow">08 / PRESENTATIONS & MEDIA</div>
+  <h2>My Work & Presentations</h2>
+  <p class="sub">
+   Project presentations, reports, event photographs and videos.
+  </p>
+
+  <div class="gallery">
+
+   <div class="media-card">
+    <h3>Business Analytics Presentation</h3>
+    <p>PowerPoint presentation</p>
+    <a href="assets/presentations/project-1.pptx" download>
+     Download PPT ↓
+    </a>
+   </div>
+
+   <div class="media-card">
+    <h3>Business Strategy Presentation</h3>
+    <p>PowerPoint presentation</p>
+    <a href="assets/presentations/project-2.pptx" download>
+     Download PPT ↓
+    </a>
+   </div>
+
+   <div class="media-card">
+    <h3>Rimore Clothing Presentation</h3>
+    <p>Brand project presentation</p>
+    <a href="assets/projects/rimore/presentation.pptx" download>
+     Download PPT ↓
+    </a>
+   </div>
+
+   <div class="media-card">
+    <h3>Event Photography</h3>
+    <img src="assets/media/event-1.jpg" alt="College event"
+     onerror="this.style.display='none'">
+   </div>
+
+   <div class="media-card">
+    <h3>Project Photography</h3>
+    <img src="assets/media/event-2.jpg" alt="Project photograph"
+     onerror="this.style.display='none'">
+   </div>
+
+   <div class="media-card">
+    <h3>Project Video</h3>
+    <video controls>
+     <source src="assets/media/project-video.mp4" type="video/mp4">
+     Your browser does not support video playback.
+    </video>
+   </div>
+
+  </div>
+ </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+ <div class="container">
+  <div class="eyebrow">09 / GET IN TOUCH</div>
+  <h2>Let's Connect</h2>
+
+  <div class="contact-grid">
+   <div class="card">
+    <h3>Open to Professional Opportunities</h3>
+    <p>
+     Interested in connecting with recruiters, companies,
+     collaborators and professionals in business and analytics.
+    </p>
+
+    <p style="margin-top:20px">Email: varunlomte99@gmail.com</p>
+    <p>Phone: 7989496183</p>
+    <p>Location: Mahabubnagar, Telangana, India</p>
+
+    <a class="project-link"
+     href="https://www.linkedin.com/in/varun-lomte-a9ba47348/"
+     target="_blank" rel="noopener">
+     Connect on LinkedIn ↗
+    </a>
+   </div>
+
+   <div class="card">
+    <h3>Send an Enquiry</h3>
+    <form action="mailto:varunlomte99@gmail.com"
+     method="post" enctype="text/plain">
+
+     <label>Name</label>
+     <input name="Name" required>
+
+     <label>Email</label>
+     <input type="email" name="Email" required>
+
+     <label>Message</label>
+     <textarea name="Message" required></textarea>
+
+     <button class="btn primary" type="submit">
+      Send Message ↗
+     </button>
+    </form>
+   </div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<footer>
+ <strong>VARUN LOMTE</strong>
+ <p>Business Analytics | Entrepreneurship | Finance</p>
+ <p>© <span id="year"></span> All Rights Reserved.</p>
+</footer>
+
+<!-- CERTIFICATE PREVIEW MODAL -->
+<div class="modal" id="certificateModal">
+ <div class="modal-box">
+
+  <div class="modal-top">
+   <strong id="modalTitle">Certificate Preview</strong>
+
+   <div class="modal-actions">
+    <a id="downloadCertificate" class="btn primary" download>
+     Download ↓
+    </a>
+    <button class="close" onclick="closeCertificate()">✕</button>
+   </div>
+  </div>
+
+  <div class="modal-content" id="modalContent"></div>
+ </div>
+</div>
+
+<script>
+
+// ========================================
+// CERTIFICATE DATABASE
+// Add new certificates to this array.
+// ========================================
+
+const certificates = [
+
+ // BUSINESS ANALYTICS
+
+ {
+  name:"Power BI Data Methods",
+  issuer:"LinkedIn Learning",
+  date:"12 October 2026",
+  file:"power-bi-data-methods.jpg",
+  category:"analytics",
+  type:"image"
+ },
+
+ {
+  name:"Excel Essential Training (Microsoft 365)",
+  issuer:"LinkedIn Learning",
+  date:"10 October 2026",
+  file:"excel-essential-training.jpg",
+  category:"analytics",
+  type:"image"
+ },
+
+ {
+  name:"SQL Server 2022 Administration",
+  issuer:"LinkedIn Learning",
+  date:"13 October 2026",
+  file:"sql-server-2022.jpg",
+  category:"analytics",
+  type:"image"
+ },
+
+ {
+  name:"Advanced Power BI: DAX Language, Formulas, and Calculations",
+  issuer:"LinkedIn Learning",
+  date:"10 October 2026",
+  file:"advanced-power-bi-dax.jpg",
+  category:"analytics",
+  type:"image"
+ },
+
+ {
+  name:"Mastering Business Intelligence with DAX, Power BI, and Excel by Microsoft Press",
+  issuer:"LinkedIn Learning",
+  date:"12 October 2026",
+  file:"mastering-business-intelligence.jpg",
+  category:"analytics",
+  type:"image"
+ },
+
+ {
+  name:"AI in Spreadsheets",
+  issuer:"EY",
+  date:"10 October 2026",
+  file:"ai-spreadsheets.pdf",
+  category:"analytics",
+  type:"pdf"
+ },
+
+ // AI & TECHNOLOGY
+
+ {
+  name:"AI Literacy Essentials",
+  issuer:"EY",
+  date:"18 September 2026",
+  file:"ai-literacy-essentials.pdf",
+  category:"ai",
+  type:"pdf"
+ },
+
+ {
+  name:"AI for Productivity",
+  issuer:"EY",
+  date:"21 September 2026",
+  file:"ai-productivity.pdf",
+  category:"ai",
+  type:"pdf"
+ },
+
+ {
+  name:"AI in Creativity",
+  issuer:"EY",
+  date:"13 October 2026",
+  file:"ai-creativity.pdf",
+  category:"ai",
+  type:"pdf"
+ },
+
+ {
+  name:"Responsible AI & Ethics",
+  issuer:"EY",
+  date:"26 November 2026",
+  file:"responsible-ai-ethics.pdf",
+  category:"ai",
+  type:"pdf"
+ },
+
+ {
+  name:"AI Powered Cybersecurity",
+  issuer:"EY",
+  date:"11 November 2026",
+  file:"ai-cybersecurity.pdf",
+  category:"ai",
+  type:"pdf"
+ },
+
+ {
+  name:"Information & Media Literacy",
+  issuer:"EY",
+  date:"11 November 2026",
+  file:"information-media-literacy.pdf",
+  category:"ai",
+  type:"pdf"
+ },
+
+ // BUSINESS DEVELOPMENT
+
+ {
+  name:"Entrepreneurship & Innovation",
+  issuer:"EY",
+  date:"11 November 2026",
+  file:"entrepreneurship-innovation.pdf",
+  category:"business",
+  type:"pdf"
+ }
+
+];
+
+
+// ========================================
+// RENDER CERTIFICATES
+// ========================================
+
+const certificateGrid =
+ document.getElementById("certificateGrid");
+
+const emptyMessage =
+ document.getElementById("emptyMessage");
+
+function renderCertificates(filter="all") {
+
+ certificateGrid.innerHTML="";
+
+ const filtered = certificates.filter(cert =>
+  filter==="all" || cert.category===filter
+ );
+
+ emptyMessage.style.display =
+  filtered.length ? "none" : "block";
+
+ filtered.forEach(cert => {
+
+  const card=document.createElement("article");
+  card.className="cert-card";
+
+  const icon=document.createElement("div");
+  icon.className="cert-icon";
+  icon.textContent=cert.type==="pdf" ? "PDF" : "IMG";
+
+  const title=document.createElement("h3");
+  title.textContent=cert.name;
+
+  const issuer=document.createElement("p");
+  issuer.textContent=cert.issuer+" · "+cert.date;
+
+  const button=document.createElement("button");
+  button.textContent="View Certificate & Download ↗";
+  button.addEventListener("click",()=>openCertificate(cert));
+
+  card.append(icon,title,issuer,button);
+  certificateGrid.appendChild(card);
+
+ });
+}
+
+renderCertificates();
+
+
+// ========================================
+// CERTIFICATE CATEGORY FILTERS
+// ========================================
+
+document.querySelectorAll(".filter").forEach(button => {
+
+ button.addEventListener("click",()=> {
+
+  document.querySelectorAll(".filter").forEach(b =>
+   b.classList.remove("active")
+  );
+
+  button.classList.add("active");
+
+  renderCertificates(button.dataset.filter);
+
+ });
+
+});
+
+
+// ========================================
+// CERTIFICATE PREVIEW
+// Supports JPG, PNG and PDF.
+// ========================================
+
+function openCertificate(cert) {
+
+ const file="assets/certificates/"+cert.file;
+
+ document.getElementById("modalTitle").textContent=cert.name;
+
+ const download=document.getElementById("downloadCertificate");
+ download.href=file;
+ download.download=cert.file;
+
+ const content=document.getElementById("modalContent");
+ content.innerHTML="";
+
+ if(cert.type==="pdf") {
+
+  const frame=document.createElement("iframe");
+  frame.src=file;
+  frame.title=cert.name;
+  content.appendChild(frame);
+
+ } else {
+
+  const img=document.createElement("img");
+  img.src=file;
+  img.alt=cert.name;
+  content.appendChild(img);
+
+ }
+
+ document.getElementById("certificateModal").classList.add("open");
+
+}
+
+function closeCertificate() {
+
+ document.getElementById("certificateModal").classList.remove("open");
+ document.getElementById("modalContent").innerHTML="";
+
+}
+
+
+// ========================================
+// MODAL CONTROLS
+// ========================================
+
+document.getElementById("certificateModal")
+ .addEventListener("click",event=>{
+
+  if(event.target.id==="certificateModal") {
+   closeCertificate();
+  }
+
+ });
+
+document.addEventListener("keydown",event=>{
+
+ if(event.key==="Escape") closeCertificate();
+
+});
+
+
+// ========================================
+// DARK / LIGHT MODE
+// ========================================
+
+function toggleTheme() {
+
+ document.body.classList.toggle("dark");
+
+ localStorage.setItem(
+  "portfolio-theme",
+  document.body.classList.contains("dark") ? "dark" : "light"
+ );
+
+}
+
+if(localStorage.getItem("portfolio-theme")==="dark") {
+ document.body.classList.add("dark");
+}
+
+
+// ========================================
+// MOBILE NAVIGATION
+// ========================================
+
+function toggleMenu() {
+
+ document.getElementById("navlinks")
+  .classList.toggle("show");
+
+}
+
+document.querySelectorAll(".navlinks a").forEach(link=>{
+
+ link.addEventListener("click",()=>{
+  document.getElementById("navlinks").classList.remove("show");
+ });
+
+});
+
+
+// ========================================
+// FOOTER YEAR
+// ========================================
+
+document.getElementById("year").textContent =
+ new Date().getFullYear();
+
+
+// ========================================
+// ACTIVE NAVIGATION
+// ========================================
+
+const sections=document.querySelectorAll("main section");
+const navItems=document.querySelectorAll(".navlinks a");
+
+const observer=new IntersectionObserver(entries=>{
+
+ entries.forEach(entry=>{
+
+  if(entry.isIntersecting) {
+
+   navItems.forEach(link=>{
+    link.classList.toggle(
+     "active",
+     link.getAttribute("href")==="#"+entry.target.id
+    );
+   });
+
+  }
+
+ });
+
+},{threshold:0.25});
+
+sections.forEach(section=>observer.observe(section));
+
+</script>
+
+</body>
+</html>
